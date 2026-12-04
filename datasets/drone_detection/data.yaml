@@ -1,0 +1,8 @@
+path: datasets/drone_detection
+train: images/train
+val: images/val
+
+names:
+  0: drone
+  1: bird
+  2: aircraft

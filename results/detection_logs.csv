@@ -1,0 +1,9 @@
+timestamp,frame,object_id,class,confidence,mean_conf,observations,movement,pixel_speed,alert,reason
+2026-12-04 07:23:04,1,1,person,0.904,0.904,1,Insufficient data,0.0,OBSERVATION,class 'person' is not a drone class
+2026-12-04 07:23:04,1,2,chair,0.324,0.324,1,Insufficient data,0.0,OBSERVATION,class 'chair' is not a drone class
+2026-12-04 07:23:06,30,1,person,0.865,0.866,30,Low apparent movement,5.6,OBSERVATION,class 'person' is not a drone class
+2026-12-04 07:23:06,30,2,chair,0.338,0.412,30,Low apparent movement,5.6,OBSERVATION,class 'chair' is not a drone class
+2026-12-04 07:23:09,60,1,person,0.909,0.894,60,Low apparent movement,3.5,OBSERVATION,class 'person' is not a drone class
+2026-12-04 07:23:09,60,2,chair,0.465,0.416,60,Low apparent movement,4.4,OBSERVATION,class 'chair' is not a drone class
+2026-12-04 07:23:11,90,1,person,0.922,0.921,60,Low apparent movement,2.5,OBSERVATION,class 'person' is not a drone class
+2026-12-04 07:23:11,90,2,chair,0.391,0.422,60,Low apparent movement,7.4,OBSERVATION,class 'chair' is not a drone class
